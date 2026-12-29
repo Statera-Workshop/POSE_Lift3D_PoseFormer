@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "po_poseformer_model.pth",
+      "run": "po_poseformer",
+      "sha256": "990ba41d54de46644db1f49b78917712aaac07ee19cc01a5661b93d48b8af35e",
+      "mb": 16.9
+    }
+  ]
+}
