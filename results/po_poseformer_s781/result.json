@@ -1,0 +1,32 @@
+{
+  "model": "po_poseformer_s781",
+  "group": "POSE",
+  "stage": "S-train",
+  "metric": "MPJPE_skill",
+  "value": 0.5711693930782598,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.3
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-30 01:15:19",
+  "extra": {
+    "params": 4214129,
+    "data": "synthetic articulated figures",
+    "light_reimplementation": true,
+    "seed": 781,
+    "bs": 256,
+    "train_min": 4.4,
+    "mpjpe_m": 0.09352568536996841,
+    "mpjpe_mean_pose_m": 0.21809470653533936,
+    "peak_vram_gb": 0.4,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.17426408657804132,
+  "last10_loss": 0.09389897109940648,
+  "steps": 8000,
+  "gpu_h": 0.074,
+  "end": "2026-12-30 01:19:45"
+}
